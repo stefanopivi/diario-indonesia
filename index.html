@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#1c6460">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Indonesia">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%20%22Indonesia%20%5Cu2014%20Diario%20di%20viaggio%22%2C%20%22short_name%22%3A%20%22Indonesia%22%2C%20%22start_url%22%3A%20%22.%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%2312433f%22%2C%20%22theme_color%22%3A%20%22%231c6460%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEv0lEQVR4nO3d3U3cQBRA4SFKGVRAJZTBAy1QBQ1RCfXkwYrlGNjYPvNz7%2Bz5lIcoEjA7c3bW9nrDw%2BPrS5Gu%2BjV6AMrNgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTk9%2BgBjPT59rz%2B/en9o8MXzscdSIgBCTEgIXcd0PbwZXtYc5sHQFt3HZC42QI6vpH0F3lsl00V0LJCMdcp8tiISa4DJVqYZajTHDxNsgPt1iNaT7vxTFNPmSYgjTJPQNc2obNn8hfO4SfefspMAWmIqQIKeCQ09/ZTJguoBGto%2BnrKNKfxxKl1nTICYrYdqITZhO5h%2BylTBqSecgR0dhcZvgnx7SfCGcARCQKC7yI9vX/0f/mAPzTRG2cPj68vo8dwC3kqf749n13FI2vWeQzBD56iB1TaTyh5orceTPB6SoqASptprfsC0WJI8espWQIq36335fltd2xRcUgp6imJAio1ZrnPYSkfVZZ6Sq6AFpf3%2BZ4nNZdHlSidRb6AyvlJH3U%2BfHZg6eopKa4DfXXqOuHAqymnBpaxnpI0oPLvdN%2BY%2BuHX4m4M4OBDCC5rQOXvpEeuZ/HfhvLWU5IeAx0RpJ5V6kpuSLwD3RCtnhJySFVMGFDYpQo7MCJEQBVnNvgiBR/eBSECKqV8vj0vf%2BA3qTWedqoMMs4jHX9P9G4uJvvkb11xulmNPwu7PSkx36ngqryLF%2BFpNj6g1cFrbme/Nqwjy1/r2dXO%2BJew1TId307Z%2Bo8RpqwP8nTqKdAOtHN80864/Sy%2BPpz4W85OoB1o5%2BuGFHD6%2Boj8wOMGtFjnLu82c8rT%2B0eu50zcl7CDsof17atY/G5WUS4kapWonpI9oOzbT8n/EHIHpOEMSIgBCTEgIYkDyn74uUr9QBIHpAgMSIgBCTEgIQYkJP2bqRrLHUiIAQkxICEGJMSAhBiQEAMSYkBCDEiIAQkxICEGJMSAhIT4bPxPNwWH/Yxmlv97pYMQt3NU/z2BLZDfuVl3JKGkCWir25JU/LzErBmlDGjRaEk6fMhmpphCBPST42vZ%2BZdgVvkFHXNkFDqgrUbHSR3WO8UR3mVpAtqCSzJkk6i%2BvQVpLmVAi0YHKx0WpsrIDaimjEsCx2xA9V1YkiDLkHfkUwW0lfdica6RTxuQ%2BvDNVCEGJMSAhBiQEO8HOufg%2BXbAkTcS4iws%2BLtFc1zxayRNQFsZ7wdazBdTyoAW3g8UQYiAfhLwfqCDP%2Bh%2B7goKHdBWoyXpcPgV/AgPShPQ1uWYhh9sVRx5kOZSBrTwfiD%2BTbjEAW3lXZLsnxaaJKCtU0sSZBm8Hyio3cIEmfQjsox88oDUmm%2BmCjEgIQYkxICEGJAQAxJiQEIMSIgBCTEgIQYkxICEGJAQAxJiQEIMSIgBCTEgIQYkxICEGJAQAxJiQEIMSIgBCTEgIQYkxICEGJAQAxJiQEIMSIgBCTEgIQYkxICEGJCQP/tNz3r0az55AAAAAElFTkSuQmCC%22%2C%20%22sizes%22%3A%20%22192x192%22%2C%20%22type%22%3A%20%22image/png%22%7D%2C%20%7B%22src%22%3A%20%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAAP7UlEQVR4nO3d3XHjxhaFUc0thzERTCQKYx4mBUWhhCYSxXMf6GLRokiRALr7dO%2B1ym8ukxB%2BzocGZerHzz%2B/XwDI87/RGwDAGAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAc/t4ew18azjEP6M3AJ5Taux%2B2phf739HbQlsIABUV2ri36cHzMUjIKY3pBATZQluEQCAUAJAdZM%2BSJl0s4kiAAChBAAglACwgs4fyfoEmDUIAEAoAWAC032gOt0Gk0kAAEIJAEAoAWAR3T6Y9QkwyxAAgFACwBwm%2Blh1ok0lnADwHA9AynJoeJYA8KiPt9fTiDFoCjofGkeHx/l7AHzPTJnL6Xh5EsW3rAC459YdZc0kdNiqiX5wqwG%2BJQB8reD4mOKWttpGFjyO1CEAfO3bQWasFPHtgajWJOoQAIBQAsBNFgH1uf1nDwFgKU2bJHgsRgC4xyKgMrf/7CQA7NWzAcUnWs/Nk172EwC%2BUXzmcosDx7cEgO95EFSNhz8cQgBYTaMaiRzrEQAeYhFQh9t/jiIATKbsdCu7YXCLAPAoi4AK3P5zIAHgSBrQlN3LsQSAJ8xyd3n4oJxl8s5ygChCADjYLLNyOnYshxMAnlPhHrPCNnxSYZMqbANz%2BfHzz%2B/R28B8hn8Ueb0BY7%2BGof/P23kDWJK/CcysBo68T2/t4QyTsgJgI/ek3djVNOIzAIBQAsBG/r%2BwPtz%2B044A0JAG7GQH0pQAsJ17z%2BEcAvYQAHbxIKgdD39oTQAAQgnArOrcWVsEtDDR7b/jOy8BmNLpknPhMZxTcWoCMLciF55FwLFmuf13WGfn/wSez5dX3fCJcGcWDN%2B2SVXepTVPQp4lAJOZaygM36QFFNyrlU9CnuIR0Ezur7hLrcd/vf81Cw5RbU9OdBLyLQFYytjL7zSnqg2sNZz36th9a74vxiOgaTx%2B7Zm/tOAMXI8AzGHDnZeL8Gzzfat9eOL0W5UATMNF%2BIgOzyjS9qoTb2ECMBOX4rXhT6XX3sNOubUJwHyevSaXvCCHz/1r6%2B1nZ9ryBGBKmVdmwaF/ywI7PPMcSyMAs4pam080%2Bi9NusOjTq1wAjCx5S/USef%2BtYl2%2B/InFZcEYG6rXq7LjP5L9ff8qqcTtwjACpZ5XLvk3L9Wc/8vcxbxOAFYxOz3biGj/1Kd/T/7ycNmArCOSS/jwNF/afghmPS04RACsJS5Lubw0X9p1FGY64ThcAKwoCke5pr%2Bn/Q/ClOcJzQlAGuqfG0b/Xd0OxCVzxC6EYBl1Vzdm/7fan0Uap4YDCEAKyt1qRv9T2l0IEqdEgznL4KtbMOl22hMm/7ParHHTH8%2BsQKIMPBvORn9Ox17RPxVLy5ZAUR48GI2/Qs6dh%2BOOhOoSQBS1P8tQ27pvCdN/xweAWW5M0oOvOyN/kaOOkZ9TgPqswLIcuvyNv2ncNS%2B7XAaMAUrgFCXo8T0n0uLdYDRn8kKIFSLC9707%2BPw/Wz6xxKAXKfLvsNjZQ53yN4%2B9gRgRh4BcQDTfwizm52sANjL9B/FnmcnAWAXM2gs%2B589BIDtTJ8KHAU2EwA2MnfqcCzYRgDYwsSpxhFhAwHgaWZNTY4LzxIAnmPKVObo8BQB4AnmS32OEY8TAIBQAtDP7Ldms29/jqmP1NQbP51/Rm9AlvPJPd3/xO%2BynMvH2%2Btc55gTbAjfBdTJl%2Bf3LJeoi3NSU5xgU18as7MCGGneBQHs5K6iAiuAHh4/1wuWwIU6tWpn1NTXwnp8CFzLx9trqYFbamPYoM4RrHZu8%2BIRUE0eDbEMQ78yj4CaO/CPN3Xm0l1G//Nn3tM%2BihXAHPqvCUz/lXT7rVCnzVx8BtDW4deDB6nU1OLMdKq3ZgUwpdYLAhfeehotApwqU/MZQCetr5MDr22X9MKOOk8mOp%2B5wwqgk9MJ3e6yOb2yy4bWjP6VWAGMUfYqcvu/vG3nRtkzlj2sAMY4n%2B4GLsnM/bGsAEo4NgNu/7mvwiLA6K/ACqAECwJCmPulWAEUtbkEbv95ROdFgLlfkxVAUdYELMDcL04Aqmv9%2B6PQgtE/BY%2BAJnO/BJ7/8LgWT4HM/blYAUzGoyEKMvcnZQUwt8sMuP3nWfsXAUb/1KwA5mZBwBDm/hp8HfQiXJB042RbhgCks3RI5uiHEwCAUAIQzQ0gzoFkAgAQSgAAQgkAQCgByOXhLyfOhFgCABBKAABCCUAoq34uOR8yCQBAKAEACCUAAKEEACCUACTyiR/XnBWBBAAglAAAhBIAgFACABBKAABCCQBAKAGI47f9uMW5kUYAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQv34%2Bef36G0AYAArAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAqH9Gb8D6Pt5eN/xXv97/Hr4lHGLbAb3DsWaUHz///B69DYs7al4YEwMdPvRvcZTpSQCaazE7jIkOug39WxxlWhOA5lrPEWPiKB9vr7/e/w6f%2B19ylGlBAJrrM1AMiG0qD/1bHGuOIgDN9R8uBsR9Mw79a44y%2BwlAc6MGjQFxbfahf4tjzTYC0FyFoZM8INa4339E8lFmGwFors7oSRsQdfZ8f2nHmm0EoLmCYyhhOhTc7f0lHGj2EIDmak6i01OR9QZEzb093HoHmkP4LqCKWl%2Bu52fiH2%2Bvp3%2Bavl0H5x%2Bnw3sde3T6jOae%2B4eJ%2BC6g5g65wlt/jHn%2BpHSuW8XLfdL0w95Pr9xoL3XY/vPrz3WgaUQAirpzfe4fE9f/%2BUQDoufX8nQY%2BrdeuUPy728ACXwGMKUWX0h55zUrDIjrG/wWI/LyNYf/1Jdb0vqI11n/1dn/CawApnR5bRzy6OPOmuBl0N3i9SY1esjT7U7/Wd22ZPj6z9AfRQCm1%2BGa6RaDpwbBgSWoP3c6JP/%2Bvz1wF/ksug4BWES3AXErBn3sf8c6zzo2a9fdy7f4cgW2/72uNz7k/9Ouya%2BBLqjDgGjxRj2fePR5o6Z%2Bvf89//Oyyg%2BlBJ1ZASzr8DXB%2BaX2v0jnd1ljON7RLfktGPoD%2BS2gIIFX2vKj/5YFvgIv9tj1ZAUQpNGaoKbw8RH%2B4/MgAQi15IBY8ofaIyr5bCAA0ZYZEEb/tz7tonmPNQcSAP413YAw9Dew07gkAPxH8QFRfPPm8mn9N3BLGMVvAfGQ4QPC6O/AUU4jADytw5gwCIbr88XaL471UALALlFfyBOu0VdBMJAAAITyXUAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFD%2BIExz275D0ZcmlnX49yQ71ozi20CbO2peGBMDdftLKY4yPQlAcy1mhzHRgT%2BPxfIEoLnWc8SYOMrH2%2Bv136sqwlGmBQFors9AMSC2qTz0b3GsOYoANNd/uBgQ98049K85yuwnAM2NGjQGxLXZh/4tjjXbCEBzFYZO8oBY437/EclHmW0EoLk6oydtQNTZ8/2lHWu2EYDmCo6hhOlQcLf3l3Cg2UMAmqs5iU5PRdYbEDX39nDrHWgO4buAKmp9uZ6fiX%2B8vZ7%2Bafp2HZx/nA7vdezR6TOae%2B4fJuK7gJo75Apv/THm%2BZPSuW4VL/dJ0w97P71yo73UYfvPrz/XgaYRASjqzvW5f0xc/%2BcTDYieX8vTYejfeuUOyb%2B/ASTwGcCUWnwh5Z3XrDAgrm/wW4zIy9cc/lNfbknrI15n/Vdn/yewApjS5bVxyKOPO2uCl0F3i9eb1OghT7c7/Wd125Lh6z9DfxQBmF6Ha6ZbDJ4aBAeWoP7c6ZD8%2B//2wF3ks%2Bg6BGAR3QbErRj0sf8d6zzr2Kxddy/f4ssV2P73ut74kP9Puya/BrqgDgOixRv1fOLR542a%2BvX%2B9/zPyyo/lBJ0ZgWwrMPXBOeX2v8ind9ljeF4R7fkt2DoD%2BS3gIIEXmnLj/5bFvgKvNhj15MVQJBGa4KawsdH%2BI/PgwQg1JIDYskfao%2Bo5LOBAERbZkAY/d/6tIvmPdYcSAD413QDwtDfwE7jkgDwH8UHRPHNm8un9d/ALWEUvwXEQ4YPCKO/A0c5jQDwtA5jwiAYrs8Xa7841kMJALtEfSFPuEZfBcFAAgAQyncBAYQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAj1f2bx/mg9Bkt7AAAAAElFTkSuQmCC%22%2C%20%22sizes%22%3A%20%22512x512%22%2C%20%22type%22%3A%20%22image/png%22%2C%20%22purpose%22%3A%20%22any%20maskable%22%7D%5D%7D">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEUUlEQVR4nO3d3XHTQBhG4YWhDCqgEsrIRVpIFTREJdTDhQaNMD5Gllba95PPc8UMA/6yOtGPJSefvr6/Nemez6MHUC7jEDIOIeMQMg4h4xAyDiHjEDIOIeMQMg4h4xAyDiHjEDIOIeMQMg4h4xAyDiHjEDIOIeMQMg4h4xAyDiHjEDIOIeMQMg4h4xAyDiHjEDIOIeMQMg4h4xAyDiHjEDIOIeMQMg4h4xAyDiHjEDIOIeMQMg4h4xAyDiHjEDIOIeMQMg4h4xD6MnqAs/36+D794duPn8f9k2twzyFkHELGIfRyccznDfOZxGMve8LRrhHHys18psCRNigfx7QZojZG4Ejb1I4jfAOEj/dfteNYngeEbInlGNVPU2rHcWN4H8MH6Kt8HBu+O9dfsOy5VKm+22gXiKPFHFyudECZXCEOHeQicQzfeVxvt9Fa+/T1/W30DH3cNHHmFhr40oe6yJ6jxWySkDG6yI1jw9FhyMFl5wEl+eo3NI7970Cf9h2854XC32hPPOfYeQj/9fF95T9Zs1XW/1cb5tzwQmdKjKMduXAhe6P8MlpsHO2A5eu19+4+SWYZLTmOdm9zblvHIw7qvSaJLaOFx9F2r+bR53o7h0kuo+XHMdmwHz7zEmDDPOFZTEIvZW/cLOX6u6nneHaeEmW0KnG0Z/oYfm/l8V9VKaMViqP9vay0xCG37JfWjJ2pUhztz+IGlvF4gMdjx6pxQrrG8DJm5SIgxfYcJKeMFjbMHleII3BjBI60Qfk4YjdD7GDrDY5j5wqGb4DqX934H97yyp9Uvmt4E7PxccyerSRnER/o+3DJyQbHcffzRS+1L7nbRMgXHvc+x8rFCvw+e2Dl/CFNzIIOK5Nnf7jKBaQ1MYuLY/agknLd3D3ziG1iVuB9jvxF3KDEF1UgDo1SL45yx5RJxbHrxaHTGIeQcQgVi6PikXtWbvhicehMxiFkHELGIWQcQnG37JXDPYeQcQgZh5BxCBmHkHEIGYeQcQgZh5BxCBmHkHEIjfzE25ofvzfcf5/ti5q2r5F3ZTv+Rou+Nj/sebFQ0uNYOnTpOz79e5lEKsUx6b70hz4UXjqUxId91m+tzUvf8SViD477Jcax1Pc3ba180UObO+73gnWXHsdSlf1/zq+E2qlSHJPuiSSf547to14cS1WuOavMeaN2HJOVSz98Lz0pNO0V4tBBvLciZBxCxiFkHEKJt+wnw0/XC11WHCT9xluVNyQmFwslPY6l5Lcy/3WBUCrFMQm8CfJA6URy3wQ79KBT62bvKLlxTGo9eNF32uExpcexVOWW/WT/tMbxtFoPe5a+/KkXx1KtW+EbpjWOPmp9wKTEtNeJQ915b0XIOISMQ8g4hIxDyDiEjEPIOISMQ8g4hIxDyDiEjEPIOISMQ8g4hIxDyDiEjEPIOISMQ8g4hIxDyDiEjEPIOISMQ8g4hIxDyDiEjEPIOISMQ8g4hIxD6DcyoaFRneMd/gAAAABJRU5ErkJggg==">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEv0lEQVR4nO3d3U3cQBRA4SFKGVRAJZTBAy1QBQ1RCfXkwYrlGNjYPvNz7+z5lIcoEjA7c3bW9nrDw+PrS5Gu+jV6AMrNgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTEgIQYkBADEmJAQgxIiAEJMSAhBiTk9+gBjPT59rz+/en9o8MXzscdSIgBCTEgIXcd0PbwZXtYc5sHQFt3HZC42QI6vpH0F3lsl00V0LJCMdcp8tiISa4DJVqYZajTHDxNsgPt1iNaT7vxTFNPmSYgjTJPQNc2obNn8hfO4SfefspMAWmIqQIKeCQ09/ZTJguoBGto+nrKNKfxxKl1nTICYrYdqITZhO5h+ylTBqSecgR0dhcZvgnx7SfCGcARCQKC7yI9vX/0f/mAPzTRG2cPj68vo8dwC3kqf749n13FI2vWeQzBD56iB1TaTyh5orceTPB6SoqASptprfsC0WJI8espWQIq36335fltd2xRcUgp6imJAio1ZrnPYSkfVZZ6Sq6AFpf3+Z4nNZdHlSidRb6AyvlJH3U+fHZg6eopKa4DfXXqOuHAqymnBpaxnpI0oPLvdN+Y+uHX4m4M4OBDCC5rQOXvpEeuZ/HfhvLWU5IeAx0RpJ5V6kpuSLwD3RCtnhJySFVMGFDYpQo7MCJEQBVnNvgiBR/eBSECKqV8vj0vf+A3qTWedqoMMs4jHX9P9G4uJvvkb11xulmNPwu7PSkx36ngqryLF+FpNj6g1cFrbme/Nqwjy1/r2dXO+Jew1TId307Z+o8RpqwP8nTqKdAOtHN80864/Sy+Ppz4W85OoB1o5+uGFHD6+oj8wOMGtFjnLu82c8rT+0eu50zcl7CDsof17atY/G5WUS4kapWonpI9oOzbT8n/EHIHpOEMSIgBCTEgIYkDyn74uUr9QBIHpAgMSIgBCTEgIQYkJP2bqRrLHUiIAQkxICEGJMSAhBiQEAMSYkBCDEiIAQkxICEGJMSAhIT4bPxPNwWH/Yxmlv97pYMQt3NU/z2BLZDfuVl3JKGkCWir25JU/LzErBmlDGjRaEk6fMhmpphCBPST42vZ+ZdgVvkFHXNkFDqgrUbHSR3WO8UR3mVpAtqCSzJkk6i+vQVpLmVAi0YHKx0WpsrIDaimjEsCx2xA9V1YkiDLkHfkUwW0lfdica6RTxuQ+vDNVCEGJMSAhBiQEO8HOufg+XbAkTcS4iws+LtFc1zxayRNQFsZ7wdazBdTyoAW3g8UQYiAfhLwfqCDP+h+7goKHdBWoyXpcPgV/AgPShPQ1uWYhh9sVRx5kOZSBrTwfiD+TbjEAW3lXZLsnxaaJKCtU0sSZBm8Hyio3cIEmfQjsox88oDUmm+mCjEgIQYkxICEGJAQAxJiQEIMSIgBCTEgIQYkxICEGJAQAxJiQEIMSIgBCTEgIQYkxICEGJAQAxJiQEIMSIgBCTEgIQYkxICEGJAQAxJiQEIMSIgBCTEgIQYkxICEGJCQP/tNz3r0az55AAAAAElFTkSuQmCC">
+<title>Indonesia — Diario di viaggio</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+:root{--ink:#2c2320;--paper:#f6efe1;--card:#fffdf7;--line:#e7dcc6;
+ --terra:#a8462b;--teal:#1c6460;--gold:#bd8a2c;--muted:#8a7d6c;}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+ -webkit-font-smoothing:antialiased;}
+body{padding-bottom:74px;}
+.serif{font-family:Georgia,"Times New Roman",serif;}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:20;background:linear-gradient(135deg,#12433f,#1c6460);
+ color:#f6efe1;padding:calc(env(safe-area-inset-top) + 12px) 16px 12px;display:flex;align-items:center;gap:10px;
+ box-shadow:0 2px 12px rgba(0,0,0,.15);}
+.topbar .logo{width:30px;height:30px;flex:none;}
+.topbar h1{font-family:Georgia,serif;font-size:17px;margin:0;font-weight:700;letter-spacing:.01em;}
+.topbar .sub{font-size:10.5px;color:#f2d9a8;letter-spacing:.14em;text-transform:uppercase;margin-top:1px;}
+.back{background:none;border:none;color:#f6efe1;font-size:15px;display:flex;align-items:center;gap:5px;
+ padding:6px 4px;cursor:pointer;font-weight:600;}
+/* views */
+.view{display:none;padding:14px 14px 18px;max-width:640px;margin:0 auto;}
+.view.active{display:block;animation:fade .18s ease;}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.view-title{font-family:Georgia,serif;font-size:20px;font-weight:700;margin:4px 2px 12px;color:#3a2e26;}
+.view-title small{display:block;font-family:inherit;font-size:12px;font-weight:400;color:var(--muted);
+ letter-spacing:.04em;margin-top:3px;text-transform:none;}
+/* day list */
+.reg-head{display:flex;align-items:baseline;justify-content:space-between;margin:16px 2px 8px;
+ padding-bottom:5px;border-bottom:2px solid var(--rc);}
+.reg-head span{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rc);}
+.reg-head small{color:var(--muted);font-size:11px;letter-spacing:.08em;}
+.daycard{width:100%;display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);
+ border-left:4px solid var(--rc);border-radius:12px;padding:11px 12px;margin-bottom:9px;text-align:left;
+ cursor:pointer;font-family:inherit;}
+.daycard:active{background:#f3ead9;}
+.dc-n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--rc);color:#fff;
+ display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;}
+.dc-body{flex:1;min-width:0;}
+.dc-date{display:block;font-size:11px;color:var(--muted);letter-spacing:.03em;}
+.dc-title{display:block;font-family:Georgia,serif;font-size:14.5px;color:#3a2e26;line-height:1.25;margin-top:2px;}
+.dc-arr{color:var(--rc);font-size:22px;font-weight:700;flex:none;}
+/* detail */
+.detail{display:none;max-width:640px;margin:0 auto;padding:6px 14px 18px;}
+.detail.active{display:block;animation:fade .18s ease;}
+.det-head{border-bottom:2px solid var(--rc);padding-bottom:10px;margin-bottom:12px;}
+.det-eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--rc);font-weight:700;}
+.det-head h2{font-family:Georgia,serif;font-size:20px;margin:4px 0 3px;color:#3a2e26;line-height:1.18;}
+.det-loc{font-size:11.5px;color:var(--muted);letter-spacing:.06em;}
+.stop{margin-bottom:12px;}
+.stop-nm{font-weight:800;color:var(--rc);font-size:13.5px;margin-bottom:2px;}
+.stop-tx{font-size:14px;line-height:1.5;color:#3d332b;}
+.stop-tx i,.stop-tx em{color:#6a4a34;}
+.maps{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 12px;}
+.mapbtn{background:#eef0e9;border:1px solid #d8ddcf;color:var(--teal);border-radius:20px;
+ padding:6px 12px;font-size:12.5px;text-decoration:none;font-weight:600;}
+.mapbtn:active{background:#e2e7d8;}
+.callout{background:#efe4cf;border-left:3px solid var(--gold);border-radius:8px;padding:9px 12px;
+ font-size:13px;line-height:1.45;margin-bottom:12px;}
+.cl-lab{font-weight:800;text-transform:uppercase;font-size:10.5px;letter-spacing:.06em;color:#8a5a1e;}
+.qbox{font-family:Georgia,serif;font-style:italic;text-align:center;color:#4a3b30;font-size:14px;
+ line-height:1.5;margin:6px 8px 14px;}
+.qbox .qwho,.qcard .qwho{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:10.5px;
+ letter-spacing:.08em;text-transform:uppercase;color:var(--terra);margin-top:6px;font-weight:700;}
+.diarywrap{margin-top:6px;}
+.diary-lab{display:block;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.05em;
+ text-transform:uppercase;margin-bottom:6px;}
+.diary{width:100%;min-height:130px;border:1px solid var(--line);border-radius:12px;background:#fffdf7;
+ padding:12px;font-family:Georgia,serif;font-size:15px;line-height:1.6;color:#2c2320;resize:vertical;
+ background-image:repeating-linear-gradient(#fffdf7,#fffdf7 27px,#eadfc7 27px,#eadfc7 28px);}
+.diary:focus{outline:2px solid var(--teal);border-color:var(--teal);}
+.saved{font-size:11px;color:var(--teal);margin-top:5px;height:14px;transition:opacity .3s;}
+/* phrases */
+.phr{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin-bottom:7px;
+ display:flex;flex-direction:column;}
+.phr-id{font-weight:800;color:var(--teal);font-size:15px;}
+.phr-it{font-size:12.5px;color:var(--muted);margin-top:1px;}
+/* packing */
+.pack{display:flex;align-items:flex-start;gap:11px;background:var(--card);border:1px solid var(--line);
+ border-radius:10px;padding:11px 12px;margin-bottom:7px;font-size:14px;line-height:1.35;cursor:pointer;}
+.pack input{width:20px;height:20px;flex:none;margin-top:1px;accent-color:var(--terra);}
+.pack input:checked + span{text-decoration:line-through;color:var(--muted);}
+.pkbar{display:flex;justify-content:space-between;align-items:center;margin:2px 2px 12px;}
+.pkbar .cnt{font-size:12.5px;color:var(--muted);}
+.minibtn{background:#eef0e9;border:1px solid #d8ddcf;color:var(--teal);border-radius:18px;padding:5px 12px;
+ font-size:12px;font-weight:600;cursor:pointer;}
+/* advice */
+.acc{background:var(--card);border:1px solid var(--line);border-radius:11px;margin-bottom:8px;overflow:hidden;}
+.acc summary{list-style:none;padding:13px 14px;font-weight:700;font-size:14.5px;color:#3a2e26;cursor:pointer;
+ display:flex;justify-content:space-between;align-items:center;font-family:Georgia,serif;}
+.acc summary::-webkit-details-marker{display:none;}
+.acc summary::after{content:"+";color:var(--terra);font-size:20px;font-weight:400;}
+.acc[open] summary::after{content:"–";}
+.acc-b{padding:0 14px 14px;font-size:13.5px;line-height:1.55;color:#3d332b;}
+.acc-b i{color:#6a4a34;}
+/* info / quotes */
+.qcard{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:11px;
+ padding:14px 15px;margin-bottom:9px;font-family:Georgia,serif;font-style:italic;font-size:14.5px;line-height:1.5;color:#4a3b30;}
+.about{background:linear-gradient(135deg,#12433f,#1c6460);color:#f6efe1;border-radius:14px;padding:18px;margin-top:6px;}
+.about h3{font-family:Georgia,serif;margin:0 0 6px;font-size:16px;}
+.about p{font-size:13px;line-height:1.55;margin:0 0 8px;color:#eadfca;}
+.about .dates{color:#f2d9a8;font-weight:700;letter-spacing:.1em;}
+/* budget */
+.bnum{display:flex;gap:7px;margin:2px 0 10px;}
+.bnum .bn{flex:1;background:linear-gradient(135deg,#1c6460,#2b6f63);color:#f6efe1;border-radius:12px;
+ padding:11px 6px;text-align:center;}
+.bnum .bn span{display:block;font-size:9.5px;letter-spacing:.04em;text-transform:uppercase;color:#f2d9a8;margin-bottom:3px;}
+.bnum .bn b{font-size:14px;}
+.bnote{font-size:13px;line-height:1.5;color:#3d332b;margin:0 2px 12px;}
+.tracker{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px;margin-top:12px;}
+.trk-h{font-family:Georgia,serif;font-weight:700;font-size:15px;color:#3a2e26;margin-bottom:9px;}
+.trk-cur{display:flex;gap:6px;margin-bottom:10px;}
+.trk-cur button{flex:1;border:1px solid var(--line);background:#f3ead9;border-radius:8px;padding:7px;
+ font-size:12.5px;font-weight:600;color:var(--muted);cursor:pointer;font-family:inherit;}
+.trk-cur button.on{background:var(--teal);color:#fff;border-color:var(--teal);}
+.trk-total{font-size:14px;margin-bottom:10px;color:#3d332b;}
+.trk-total b{color:var(--terra);font-size:19px;}
+.trk-add{display:flex;gap:6px;margin-bottom:8px;}
+.trk-add input{border:1px solid var(--line);border-radius:9px;padding:9px;font-size:14px;font-family:inherit;min-width:0;}
+#trkAmt{width:36%;}
+#trkNote{flex:1;}
+.trk-add button{background:var(--terra);color:#fff;border:none;border-radius:9px;width:44px;font-size:22px;
+ cursor:pointer;flex:none;}
+.trk-row{display:flex;justify-content:space-between;align-items:center;padding:9px 2px;
+ border-bottom:1px solid var(--line);font-size:14px;}
+.trk-row .tn{color:#3d332b;}
+.trk-row .ta{font-weight:700;color:var(--teal);margin-left:8px;white-space:nowrap;}
+.trk-row button{background:none;border:none;color:#bb8a8a;font-size:16px;cursor:pointer;padding:0 4px;margin-left:6px;}
+.trk-empty{color:var(--muted);font-size:12.5px;padding:6px 2px;}
+/* bottom nav */
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fffdf7;border-top:1px solid var(--line);
+ display:flex;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -2px 12px rgba(0,0,0,.06);}
+.nav button{flex:1;background:none;border:none;padding:8px 1px 7px;display:flex;flex-direction:column;
+ align-items:center;gap:3px;color:var(--muted);font-size:9px;font-weight:600;cursor:pointer;font-family:inherit;}
+.nav button span{white-space:nowrap;letter-spacing:0;}
+.nav button svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;}
+.nav button.active{color:var(--terra);}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div id="backwrap" style="display:none">
+    <button class="back" id="backbtn">‹ Giorni</button>
+  </div>
+  <div class="logo"><svg viewBox="0 0 120 78"><g fill="none" stroke="#f2d9a8" stroke-width="3" stroke-linecap="round"><line x1="60" y1="8" x2="60" y2="18"/><line x1="40" y1="12" x2="45" y2="21"/><line x1="80" y1="12" x2="75" y2="21"/><line x1="24" y1="24" x2="32" y2="30"/><line x1="96" y1="24" x2="88" y2="30"/></g><path d="M32 46 A28 28 0 0 1 88 46 Z" fill="#f2d9a8"/><g fill="none" stroke="#f2d9a8" stroke-width="3.4" stroke-linecap="round"><path d="M12 58 q12 -8 24 0 t24 0 t24 0 t24 0"/><path d="M12 68 q12 -8 24 0 t24 0 t24 0 t24 0"/></g></svg></div>
+  <div>
+    <h1>Indonesia</h1>
+    <div class="sub">Toraja · Sumba · Komodo</div>
+  </div>
+</header>
+
+<!-- GIORNI -->
+<div class="view active" id="v-giorni">
+  <div id="daylist">
+    <div class="view-title serif">Il viaggio<small>17 giorni · 11–27 agosto 2026 · tocca un giorno per le note e il diario</small></div>
+    <div class="reg-head" style="--rc:#a8462b"><span>Sulawesi & Toraja</span><small>11–16 ago</small></div><button class="daycard" data-day="0" style="--rc:#a8462b">
+      <span class="dc-n">1</span>
+      <span class="dc-body"><span class="dc-date">11/08</span>
+      <span class="dc-title">Arrivo a Giacarta</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="1" style="--rc:#a8462b">
+      <span class="dc-n">2</span>
+      <span class="dc-body"><span class="dc-date">12/08</span>
+      <span class="dc-title">Volo per Makassar · Rammang-Rammang</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="2" style="--rc:#a8462b">
+      <span class="dc-n">3</span>
+      <span class="dc-body"><span class="dc-date">13/08</span>
+      <span class="dc-title">Da Makassar a Toraja · via Enrekang</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="3" style="--rc:#a8462b">
+      <span class="dc-n">4</span>
+      <span class="dc-body"><span class="dc-date">14/08</span>
+      <span class="dc-title">Lemo · Kambira · Tampang Allo · Ke'te Kesu'</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="4" style="--rc:#a8462b">
+      <span class="dc-n">5</span>
+      <span class="dc-body"><span class="dc-date">15/08</span>
+      <span class="dc-title">Mercato di Bolu · Pallawa · Batutumonga</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="5" style="--rc:#a8462b">
+      <span class="dc-n">6</span>
+      <span class="dc-body"><span class="dc-date">16/08</span>
+      <span class="dc-title">Ritorno a Makassar · Sengkang</span></span>
+      <span class="dc-arr">›</span></button><div class="reg-head" style="--rc:#1c6460"><span>Sumba</span><small>17–22 ago</small></div><button class="daycard" data-day="6" style="--rc:#1c6460">
+      <span class="dc-n">7</span>
+      <span class="dc-body"><span class="dc-date">17/08</span>
+      <span class="dc-title">Volo per Tambolaka · Lendongara · Mananga Aba</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="7" style="--rc:#1c6460">
+      <span class="dc-n">8</span>
+      <span class="dc-body"><span class="dc-date">18/08</span>
+      <span class="dc-title">Weekuri Lagoon · Mandorak · Ratenggaro</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="8" style="--rc:#1c6460">
+      <span class="dc-n">9</span>
+      <span class="dc-body"><span class="dc-date">19/08</span>
+      <span class="dc-title">Lapopu Falls · Weekacura · Watubela</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="9" style="--rc:#1c6460">
+      <span class="dc-n">10</span>
+      <span class="dc-body"><span class="dc-date">20/08</span>
+      <span class="dc-title">Prai Ijing · Kerewe · Wairinding Hill</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="10" style="--rc:#1c6460">
+      <span class="dc-n">11</span>
+      <span class="dc-body"><span class="dc-date">21/08</span>
+      <span class="dc-title">Tanarara · Waimarang · Walakiri</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="11" style="--rc:#1c6460">
+      <span class="dc-n">12</span>
+      <span class="dc-body"><span class="dc-date">22/08</span>
+      <span class="dc-title">Purukambera · Tanggedu · Tenau</span></span>
+      <span class="dc-arr">›</span></button><div class="reg-head" style="--rc:#c06a2f"><span>Komodo & Flores</span><small>23–27 ago</small></div><button class="daycard" data-day="12" style="--rc:#c06a2f">
+      <span class="dc-n">13</span>
+      <span class="dc-body"><span class="dc-date">23/08</span>
+      <span class="dc-title">Volo per Labuan Bajo</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="13" style="--rc:#c06a2f">
+      <span class="dc-n">14</span>
+      <span class="dc-body"><span class="dc-date">24/08</span>
+      <span class="dc-title">Crociera · Taka Makassar · Manta Point · Padar</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="14" style="--rc:#c06a2f">
+      <span class="dc-n">15</span>
+      <span class="dc-body"><span class="dc-date">25/08</span>
+      <span class="dc-title">Crociera · Pink Beach · Komodo · Kalong</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="15" style="--rc:#c06a2f">
+      <span class="dc-n">16</span>
+      <span class="dc-body"><span class="dc-date">26/08</span>
+      <span class="dc-title">Crociera · Manjarite · Kelor · volo</span></span>
+      <span class="dc-arr">›</span></button><button class="daycard" data-day="16" style="--rc:#c06a2f">
+      <span class="dc-n">17</span>
+      <span class="dc-body"><span class="dc-date">27/08</span>
+      <span class="dc-title">Volo di ritorno · Selamat jalan</span></span>
+      <span class="dc-arr">›</span></button>
+  </div>
+  <section class="detail" data-detail="0" style="--rc:#a8462b">
+      <div class="det-head">
+        <div class="det-eyebrow">1º giorno · 11/08</div>
+        <h2>Arrivo a Giacarta</h2>
+        <div class="det-loc">Giava, Sulawesi & Tana Toraja</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Giacarta</div><div class="stop-tx">Capitale dell'Indonesia e porta d'ingresso del viaggio, megalopoli di oltre dieci milioni di abitanti sull'isola di Giava. Prima notte per ambientarsi e recuperare il fuso (+6h sull'Italia). Se restano energie, primo assaggio di street food: <i>nasi goreng</i> e <i>sate</i>.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Jakarta%2C%20Indonesia" target="_blank" rel="noopener">◍ Jakarta</a></div><div class="callout"><span class="cl-lab">Curiosità</span> Il nome deriva da <i>Jayakarta</i>, «vittoria compiuta». Tenete a portata passaporto ed e-VOA.</div><div class="qbox">«Il primo sospiro dell'Oriente sul mio volto: impalpabile e ammaliante, come la promessa sussurrata di una gioia misteriosa.»<span class="qwho">Joseph Conrad</span></div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 11/08</label>
+        <textarea class="diary" data-key="diary_1" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="1" style="--rc:#a8462b">
+      <div class="det-head">
+        <div class="det-eyebrow">2º giorno · 12/08</div>
+        <h2>Volo per Makassar · Rammang-Rammang</h2>
+        <div class="det-loc">Giava, Sulawesi & Tana Toraja</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Rammang-Rammang</div><div class="stop-tx">Uno dei più grandi complessi carsici a torri del mondo. Giro in barca sul fiume Pute tra risaie e pinnacoli calcarei fino al villaggio nascosto di Kampung Berua. Nell'area di Maros-Pangkep, alcune delle pitture rupestri più antiche del mondo (~51.000 anni).</div></div><div class="stop"><div class="stop-nm">Makassar</div><div class="stop-tx">Storico porto delle spezie, patria dei Bugis e delle golette <i>pinisi</i>. Al tramonto passeggiata sulla Pantai Losari. Da provare: <i>Coto Makassar</i>, <i>Konro</i> e <i>Pisang Epe</i>. Souvenir e seta su Jl. Somba Opu.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Rammang-Rammang%2C%20Indonesia" target="_blank" rel="noopener">◍ Rammang-Rammang</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Pantai%20Losari%20Makassar%2C%20Indonesia" target="_blank" rel="noopener">◍ Pantai Losari Makassar</a></div><div class="callout"><span class="cl-lab">Curiosità</span> Il nome «Makassar» arrivò in Europa con il <i>macassar oil</i> per capelli: così diffuso da far inventare gli <i>antimacassar</i>, i centrini salva-poltrona.</div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 12/08</label>
+        <textarea class="diary" data-key="diary_2" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="2" style="--rc:#a8462b">
+      <div class="det-head">
+        <div class="det-eyebrow">3º giorno · 13/08</div>
+        <h2>Da Makassar a Toraja · via Enrekang</h2>
+        <div class="det-loc">Giava, Sulawesi & Tana Toraja</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Il viaggio in quota</div><div class="stop-tx">Lungo trasferimento (~8-9h) che è già viaggio: dalle pianure musulmane si sale all'altopiano cristiano dei Toraja. A Enrekang il <i>Gunung Nona</i> dalla forma sinuosa e le pareti di Bamba Puang. Terra di caffè di montagna e del formaggio <i>dangke</i>.</div></div><div class="stop"><div class="stop-nm">Rantepao</div><div class="stop-tx">Cittadina base dell'altopiano. Compaiono le prime <i>tongkonan</i>. A cena il <i>Pa'piong</i> (carne cotta nel bambù) col pregiato <i>Kopi Toraja</i>.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Gunung%20Nona%20Enrekang%2C%20Indonesia" target="_blank" rel="noopener">◍ Gunung Nona Enrekang</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Rantepao%2C%20Indonesia" target="_blank" rel="noopener">◍ Rantepao</a></div><div class="callout"><span class="cl-lab">Nota</span> Agosto è alta stagione dei funerali Toraja (<i>Rambu Solo'</i>): con una guida e nel rispetto delle regole potreste avere l'occasione rara di assistervi.</div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 13/08</label>
+        <textarea class="diary" data-key="diary_3" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="3" style="--rc:#a8462b">
+      <div class="det-head">
+        <div class="det-eyebrow">4º giorno · 14/08</div>
+        <h2>Lemo · Kambira · Tampang Allo · Ke'te Kesu'</h2>
+        <div class="det-loc">Giava, Sulawesi & Tana Toraja</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Lemo</div><div class="stop-tx">Parete rocciosa con decine di tombe scavate a mano e file di <i>Tau Tau</i>, le effigi lignee dei defunti a grandezza naturale, che osservano la valle dall'alto.</div></div><div class="stop"><div class="stop-nm">Kambira</div><div class="stop-tx">Le commoventi «baby graves»: i neonati morti prima della dentizione venivano deposti in cavità di un grande albero vivo, che li «nutriva» riassorbendoli nella natura.</div></div><div class="stop"><div class="stop-nm">Tampang Allo</div><div class="stop-tx">Grotta funeraria intima legata ai re di Sangalla: antiche bare a forma di barca (<i>erong</i>), Tau Tau e teschi sulle rocce.</div></div><div class="stop"><div class="stop-nm">Ke'te Kesu'</div><div class="stop-tx">Il villaggio più celebre e conservato: allineamento di tongkonan e tombe sospese ai dirupi. Centro d'intaglio del legno, ideale per l'artigianato ligneo.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Lemo%20Toraja%2C%20Indonesia" target="_blank" rel="noopener">◍ Lemo Toraja</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Kete%20Kesu%2C%20Indonesia" target="_blank" rel="noopener">◍ Kete Kesu</a></div><div class="callout"><span class="cl-lab">Curiosità</span> La barca ricorre nei tetti delle case e nella forma delle bare: ricorda il mito d'origine dei Toraja, giunti dal mare.</div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 14/08</label>
+        <textarea class="diary" data-key="diary_4" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="4" style="--rc:#a8462b">
+      <div class="det-head">
+        <div class="det-eyebrow">5º giorno · 15/08</div>
+        <h2>Mercato di Bolu · Pallawa · Batutumonga</h2>
+        <div class="det-loc">Giava, Sulawesi & Tana Toraja</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Mercato di Bolu</div><div class="stop-tx">Il grande mercato del bestiame (a rotazione). Protagonisti i <i>tedong bonga</i>, bufali pezzati quasi albini considerati sacri: un esemplare può valere decine di migliaia di euro.</div></div><div class="stop"><div class="stop-nm">Pallawa</div><div class="stop-tx">Villaggio tradizionale tra le risaie, con tongkonan e granai dalle facciate cariche di corna di bufalo — il «curriculum» cerimoniale della famiglia.</div></div><div class="stop"><div class="stop-nm">Batutumonga</div><div class="stop-tx">Sulle pendici del monte Sesean: risaie a terrazza panoramiche e megaliti (la «Stonehenge torajana» di Bori'). A quota fa fresco: portate una felpa.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Pasar%20Bolu%20Rantepao%2C%20Indonesia" target="_blank" rel="noopener">◍ Pasar Bolu Rantepao</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Batutumonga%2C%20Indonesia" target="_blank" rel="noopener">◍ Batutumonga</a></div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 15/08</label>
+        <textarea class="diary" data-key="diary_5" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="5" style="--rc:#a8462b">
+      <div class="det-head">
+        <div class="det-eyebrow">6º giorno · 16/08</div>
+        <h2>Ritorno a Makassar · Sengkang</h2>
+        <div class="det-loc">Giava, Sulawesi & Tana Toraja</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Sengkang e il Lago Tempe</div><div class="stop-tx">In terra bugis. Sul lago Tempe i villaggi galleggianti dei pescatori si raggiungono in barca all'alba o al tramonto.</div></div><div class="stop"><div class="stop-nm">Le fabbriche di seta</div><div class="stop-tx">Laboratori familiari dove si tessono a mano sarong e stoffe di <i>seta</i> sui telai tradizionali: si vede l'intero processo e si compra dai produttori. Rientro serale a Makassar.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Danau%20Tempe%20Sengkang%2C%20Indonesia" target="_blank" rel="noopener">◍ Danau Tempe Sengkang</a></div><div class="callout"><span class="cl-lab">Curiosità</span> A fine agosto sul lago si celebra il <i>Maccera Tappareng</i>, antico rito bugis con gare di barche, musica e danze.</div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 16/08</label>
+        <textarea class="diary" data-key="diary_6" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="6" style="--rc:#1c6460">
+      <div class="det-head">
+        <div class="det-eyebrow">7º giorno · 17/08</div>
+        <h2>Volo per Tambolaka · Lendongara · Mananga Aba</h2>
+        <div class="det-loc">Sumba</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Benvenuti a Sumba</div><div class="stop-tx">Isola arcaica e poco turistica, grande il doppio di Bali ma quasi senza visitatori. Regno della fede ancestrale <i>Marapu</i>, dei megaliti vivi, dell'<i>ikat</i> e dei cavalli.</div></div><div class="stop"><div class="stop-nm">Lendongara Hill</div><div class="stop-tx">Collina panoramica fuori Tambolaka, con una croce bianca in cima e vista a 360°: splendida al tramonto.</div></div><div class="stop"><div class="stop-nm">Mananga Aba Beach</div><div class="stop-tx">Ampia spiaggia di sabbia chiara e palme; capita di incontrare cavalli e bufali al pascolo lungo la costa.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Lendongara%20Hill%20Sumba%2C%20Indonesia" target="_blank" rel="noopener">◍ Lendongara Hill Sumba</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Mananga%20Aba%20Beach%2C%20Indonesia" target="_blank" rel="noopener">◍ Mananga Aba Beach</a></div><div class="callout"><span class="cl-lab">In dono</span> Entrando nei villaggi è cortese portare <i>sirih pinang</i> (betel) o caffè e zucchero per gli anziani, e chiedere sempre il permesso prima di fotografare.</div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 17/08</label>
+        <textarea class="diary" data-key="diary_7" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="7" style="--rc:#1c6460">
+      <div class="det-head">
+        <div class="det-eyebrow">8º giorno · 18/08</div>
+        <h2>Weekuri Lagoon · Mandorak · Ratenggaro</h2>
+        <div class="det-loc">Sumba</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Weekuri Lagoon</div><div class="stop-tx">Laguna d'acqua salata turchese separata dall'oceano da una barriera corallina: uno dei rari punti dove nuotare e galleggiare in acqua calma. Rocce scivolose: scarpette da scoglio.</div></div><div class="stop"><div class="stop-nm">Mandorak Beach</div><div class="stop-tx">Caletta incastonata tra due alte falesie, con l'oceano che si infrange selvaggio: il contrario di Weekuri, a pochi passi.</div></div><div class="stop"><div class="stop-nm">Ratenggaro</div><div class="stop-tx">Villaggio spettacolare sul mare: case dai tetti a torre fino a ~15 m e tombe megalitiche sulla spiaggia. Ottimo per acquistare <i>ikat</i> dai tessitori.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Weekuri%20Lagoon%2C%20Indonesia" target="_blank" rel="noopener">◍ Weekuri Lagoon</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Ratenggaro%20Village%2C%20Indonesia" target="_blank" rel="noopener">◍ Ratenggaro Village</a></div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 18/08</label>
+        <textarea class="diary" data-key="diary_8" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="8" style="--rc:#1c6460">
+      <div class="det-head">
+        <div class="det-eyebrow">9º giorno · 19/08</div>
+        <h2>Lapopu Falls · Weekacura · Watubela</h2>
+        <div class="det-loc">Sumba</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Lapopu Falls</div><div class="stop-tx">La cascata più alta del Nusa Tenggara Est, a più gradoni, nel Parco Nazionale Manupeu Tanadaru — paradiso del birdwatching (cacatua e uccelli endemici).</div></div><div class="stop"><div class="stop-nm">Weekacura</div><div class="stop-tx">Cascata intima e nascosta, con piscine turchesi tra le risaie: sosta rinfrescante lontano dalla folla.</div></div><div class="stop"><div class="stop-nm">Watubela Beach</div><div class="stop-tx">Spiaggia selvaggia e quasi sempre deserta, tra rocce e onde oceaniche: magnifica al tramonto.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Lapopu%20Waterfall%20Sumba%2C%20Indonesia" target="_blank" rel="noopener">◍ Lapopu Waterfall Sumba</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Watubela%20Beach%2C%20Indonesia" target="_blank" rel="noopener">◍ Watubela Beach</a></div><div class="qbox">«Che senso ha l'arte, se resta separata dalla sofferenza che la circonda?»<span class="qwho">W.S. Rendra — 19 agosto 1977</span></div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 19/08</label>
+        <textarea class="diary" data-key="diary_9" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="9" style="--rc:#1c6460">
+      <div class="det-head">
+        <div class="det-eyebrow">10º giorno · 20/08</div>
+        <h2>Prai Ijing · Kerewe · Wairinding Hill</h2>
+        <div class="det-loc">Sumba</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Prai Ijing Village</div><div class="stop-tx">Villaggio tradizionale su collina vicino a Waikabubak: uma dai tetti a punta e grandi dolmen scolpiti al centro dell'abitato, dove è viva la tradizione Marapu.</div></div><div class="stop"><div class="stop-nm">Kerewe Beach</div><div class="stop-tx">Spiaggia remota di sabbia dorata e oceano aperto: tranquillità assoluta lungo la strada verso sud.</div></div><div class="stop"><div class="stop-nm">Wairinding Hill</div><div class="stop-tx">Immagine simbolo di Sumba Est: colline ondulate a savana che ricordano l'Africa, dorate ad agosto e spettacolari al tramonto.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Prai%20Ijing%20Village%2C%20Indonesia" target="_blank" rel="noopener">◍ Prai Ijing Village</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Wairinding%20Hill%2C%20Indonesia" target="_blank" rel="noopener">◍ Wairinding Hill</a></div><div class="callout"><span class="cl-lab">Curiosità</span> La forma sinuosa dei rilievi di Wairinding ha ispirato il soprannome locale di «gigante addormentato» (<i>raksasa tidur</i>).</div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 20/08</label>
+        <textarea class="diary" data-key="diary_10" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="10" style="--rc:#1c6460">
+      <div class="det-head">
+        <div class="det-eyebrow">11º giorno · 21/08</div>
+        <h2>Tanarara · Waimarang · Walakiri</h2>
+        <div class="det-loc">Sumba</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Tanarara Hill</div><div class="stop-tx">Altura sulle savane dell'entroterra est — «terra rossa» — tra grandi orizzonti e bestiame al pascolo.</div></div><div class="stop"><div class="stop-nm">Waimarang Waterfall</div><div class="stop-tx">Pozza turchese nascosta nella savana, balneabile e amata per i tuffi. Si raggiunge con un trekking, meglio al mattino.</div></div><div class="stop"><div class="stop-nm">Walakiri Beach</div><div class="stop-tx">Le famose mangrovie «danzanti»: al tramonto e con la bassa marea si stagliano sulla sabbia bagnata che riflette il cielo rosa.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Waimarang%20Waterfall%2C%20Indonesia" target="_blank" rel="noopener">◍ Waimarang Waterfall</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Walakiri%20Beach%2C%20Indonesia" target="_blank" rel="noopener">◍ Walakiri Beach</a></div><div class="callout"><span class="cl-lab">Consiglio</span> Verificate l'orario di marea: l'effetto migliore a Walakiri si ha quando bassa marea e tramonto coincidono.</div><div class="qbox">«Voglio amarti con semplicità: con parole che non vengono mai dette dalla legna al fuoco che la fa cenere.»<span class="qwho">Sapardi Djoko Damono</span></div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 21/08</label>
+        <textarea class="diary" data-key="diary_11" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="11" style="--rc:#1c6460">
+      <div class="det-head">
+        <div class="det-eyebrow">12º giorno · 22/08</div>
+        <h2>Purukambera · Tanggedu · Tenau</h2>
+        <div class="det-loc">Sumba</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Savana e spiaggia di Purukambera</div><div class="stop-tx">Grande savana costiera dove cavalli semi-selvatici <i>Sandalwood</i>, mucche e bufali pascolano liberi a due passi dal mare: il paesaggio più «africano» dell'isola.</div></div><div class="stop"><div class="stop-nm">Tanggedu Waterfall</div><div class="stop-tx">«Il Grand Canyon di Sumba»: cascate a terrazza e pozze azzurre tra pareti di roccia. Accesso avventuroso (~2,5 km a piedi): guida indispensabile.</div></div><div class="stop"><div class="stop-nm">Tenau Hill</div><div class="stop-tx">Ultimo belvedere sulle savane ondulate dell'est, per un tramonto tranquillo.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Purukambera%20Savanna%2C%20Indonesia" target="_blank" rel="noopener">◍ Purukambera Savanna</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tanggedu%20Waterfall%2C%20Indonesia" target="_blank" rel="noopener">◍ Tanggedu Waterfall</a></div><div class="qbox">«Io sono una bestia selvaggia, scacciata dal suo branco… Voglio vivere ancora mille anni.»<span class="qwho">Chairil Anwar, «Aku»</span></div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 22/08</label>
+        <textarea class="diary" data-key="diary_12" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="12" style="--rc:#c06a2f">
+      <div class="det-head">
+        <div class="det-eyebrow">13º giorno · 23/08</div>
+        <h2>Volo per Labuan Bajo</h2>
+        <div class="det-loc">Komodo & Flores</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Labuan Bajo</div><div class="stop-tx">Vivace cittadina portuale di Flores, base delle crociere a Komodo. La sera il porto (Kampung Ujung) si anima di pesce alla griglia; tramonti dai rooftop bar. Da assaggiare il caffè di Flores, tra i più pregiati d'Indonesia.</div></div><div class="stop"><div class="stop-nm">Prepararsi alla barca</div><div class="stop-tx">Preparate contanti, farmaci e crema solare: sulle isole non ci sono bancomat. Domani si salpa.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Labuan%20Bajo%2C%20Indonesia" target="_blank" rel="noopener">◍ Labuan Bajo</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Kampung%20Ujung%20Labuan%20Bajo%2C%20Indonesia" target="_blank" rel="noopener">◍ Kampung Ujung Labuan Bajo</a></div><div class="callout"><span class="cl-lab">Oltre Komodo</span> Flores è molto più dei draghi: i villaggi conici di Wae Rebo, i laghi tricolori del Kelimutu, le risaie «a ragnatela» di Cancar.</div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 23/08</label>
+        <textarea class="diary" data-key="diary_13" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="13" style="--rc:#c06a2f">
+      <div class="det-head">
+        <div class="det-eyebrow">14º giorno · 24/08</div>
+        <h2>Crociera · Taka Makassar · Manta Point · Padar</h2>
+        <div class="det-loc">Komodo & Flores</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Taka Makassar</div><div class="stop-tx">Banco di sabbia rosa a mezzaluna che emerge dal mare, circondato da acqua turchese: passeggiata e snorkeling sul reef. Nessuna ombra e correnti: restate nell'area indicata.</div></div><div class="stop"><div class="stop-nm">Siaba & Manta Point</div><div class="stop-tx">La baia di Siaba per lo snorkeling con le tartarughe verdi; poi il Manta Point, dove le mante (fino a 3-5 m) planano sotto di voi. Corrente forte: seguire la guida.</div></div><div class="stop"><div class="stop-nm">Padar Island</div><div class="stop-tx">Trekking all'alba (~30-45 min su gradini ripidi) fino alla vista iconica delle tre baie. Scarpe chiuse, torcia e acqua; su Padar i draghi non vivono più.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Taka%20Makassar%2C%20Indonesia" target="_blank" rel="noopener">◍ Taka Makassar</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Padar%20Island%2C%20Indonesia" target="_blank" rel="noopener">◍ Padar Island</a></div><div class="callout"><span class="cl-lab">Sicurezza</span> Komodo è famosa per le correnti: fate snorkeling solo dove indicato, restate in gruppo e vicino alla barca, non toccate mante e coralli.</div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 24/08</label>
+        <textarea class="diary" data-key="diary_14" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="14" style="--rc:#c06a2f">
+      <div class="det-head">
+        <div class="det-eyebrow">15º giorno · 25/08</div>
+        <h2>Crociera · Pink Beach · Komodo · Kalong</h2>
+        <div class="det-loc">Komodo & Flores</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Pink Beach</div><div class="stop-tx">Una delle poche spiagge rosa al mondo — il colore nasce dai frammenti di corallo rosso. Bagno e snorkeling dalla riva. Vietato portare via la sabbia.</div></div><div class="stop"><div class="stop-nm">Komodo Island</div><div class="stop-tx">Trekking guidato dai ranger tra i draghi di Komodo, la lucertola vivente più grande (fino a 3 m, ~70 kg). Regole: sempre col ranger, minimo 3-5 m, non correre mai.</div></div><div class="stop"><div class="stop-nm">Strawberry Rock & Kalong</div><div class="stop-tx">Snorkeling attorno a Strawberry Rock; al tramonto, a Kalong Island migliaia di volpi volanti si alzano in volo dalle mangrovie — spettacolo osservato dalla barca.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Pink%20Beach%20Komodo%2C%20Indonesia" target="_blank" rel="noopener">◍ Pink Beach Komodo</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Komodo%20Island%2C%20Indonesia" target="_blank" rel="noopener">◍ Komodo Island</a></div><div class="callout"><span class="cl-lab">Curiosità</span> Il drago «annusa» con la lingua biforcuta e percepisce una carcassa a chilometri. Ogni manta ha sul ventre un disegno di macchie unico come un'impronta digitale.</div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 25/08</label>
+        <textarea class="diary" data-key="diary_15" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="15" style="--rc:#c06a2f">
+      <div class="det-head">
+        <div class="det-eyebrow">16º giorno · 26/08</div>
+        <h2>Crociera · Manjarite · Kelor · volo</h2>
+        <div class="det-loc">Komodo & Flores</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Manjarite</div><div class="stop-tx">Baia riparata dalle acque limpide e poco profonde: snorkeling tranquillo su un reef vivace, ideale anche per chi è meno esperto.</div></div><div class="stop"><div class="stop-nm">Kelor Island</div><div class="stop-tx">Gran finale: breve salita al belvedere per abbracciare con lo sguardo isole e canali, e ultimo bagno in acque calme.</div></div><div class="stop"><div class="stop-nm">Rientro</div><div class="stop-tx">Ritorno a Labuan Bajo e volo per Giacarta (15.50). L'ultima notte sull'isola di Giava.</div></div><div class="maps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Kelor%20Island%20Komodo%2C%20Indonesia" target="_blank" rel="noopener">◍ Kelor Island Komodo</a></div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 26/08</label>
+        <textarea class="diary" data-key="diary_16" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section><section class="detail" data-detail="16" style="--rc:#c06a2f">
+      <div class="det-head">
+        <div class="det-eyebrow">17º giorno · 27/08</div>
+        <h2>Volo di ritorno · Selamat jalan</h2>
+        <div class="det-loc">Komodo & Flores</div>
+      </div>
+      <div class="stop"><div class="stop-nm">Fine del viaggio</div><div class="stop-tx">Volo di rientro in Italia. Un tempo per fermare gli ultimi pensieri e i ricordi più belli di queste tre isole così diverse — l'altopiano dei Toraja, la Sumba dei megaliti, il mare di Komodo. <i>Terima kasih, Indonesia.</i></div></div><div class="callout"><span class="cl-lab">Da ricordare</span> I nomi da non dimenticare, i sapori, i volti incontrati, il momento più bello di ciascuno: annotateli finché il viaggio è ancora addosso.</div><div class="qbox">«Vivere una volta soltanto, con pienezza: e poi morire.»<span class="qwho">Chairil Anwar, «Diponegoro»</span></div>
+      <div class="diarywrap">
+        <label class="diary-lab">✎ Il mio diario — 27/08</label>
+        <textarea class="diary" data-key="diary_17" placeholder="Scrivi qui i ricordi di oggi… (si salva sul tuo telefono)"></textarea>
+      </div>
+    </section>
+</div>
+
+<!-- VALIGIA -->
+<div class="view" id="v-valigia">
+  <div class="view-title serif">La valigia<small>Spunta man mano — le scelte restano salvate sul telefono</small></div>
+  <div class="pkbar">
+    <span class="cnt">Preparato: <b id="pkcount">0 / 0</b></span>
+    <button class="minibtn" id="resetpack">Azzera</button>
+  </div>
+  <label class="pack"><input type="checkbox" data-key="pack_0"><span>Passaporto valido 6+ mesi + copia e-VOA</span></label><label class="pack"><input type="checkbox" data-key="pack_1"><span>Assicurazione di viaggio (con evacuazione)</span></label><label class="pack"><input type="checkbox" data-key="pack_2"><span>Contanti in rupie + euro/dollari da cambiare</span></label><label class="pack"><input type="checkbox" data-key="pack_3"><span>Carte di credito/debito</span></label><label class="pack"><input type="checkbox" data-key="pack_4"><span>Abbigliamento leggero (cotone/lino)</span></label><label class="pack"><input type="checkbox" data-key="pack_5"><span>Maglie a maniche lunghe (contro le zanzare)</span></label><label class="pack"><input type="checkbox" data-key="pack_6"><span>Felpa o pile (sere fresche a Toraja)</span></label><label class="pack"><input type="checkbox" data-key="pack_7"><span>Completo sobrio e scuro (villaggi e funerali)</span></label><label class="pack"><input type="checkbox" data-key="pack_8"><span>Scarpe da trekking (Padar, Komodo, risaie)</span></label><label class="pack"><input type="checkbox" data-key="pack_9"><span>Scarpette da scoglio / sandali da acqua</span></label><label class="pack"><input type="checkbox" data-key="pack_10"><span>Costume + telo in microfibra</span></label><label class="pack"><input type="checkbox" data-key="pack_11"><span>Cappello e occhiali da sole</span></label><label class="pack"><input type="checkbox" data-key="pack_12"><span>Crema solare reef-safe (SPF alto)</span></label><label class="pack"><input type="checkbox" data-key="pack_13"><span>Repellente con DEET</span></label><label class="pack"><input type="checkbox" data-key="pack_14"><span>Kit medico + antidiarroici + sali reidratanti</span></label><label class="pack"><input type="checkbox" data-key="pack_15"><span>Anti mal di mare (cerotti/compresse/braccialetti)</span></label><label class="pack"><input type="checkbox" data-key="pack_16"><span>Torcia frontale</span></label><label class="pack"><input type="checkbox" data-key="pack_17"><span>Dry-bag impermeabile per la barca</span></label><label class="pack"><input type="checkbox" data-key="pack_18"><span>Power bank + cavi</span></label><label class="pack"><input type="checkbox" data-key="pack_19"><span>Adattatore (prese C/F; spine IT ok)</span></label><label class="pack"><input type="checkbox" data-key="pack_20"><span>Borraccia riutilizzabile</span></label><label class="pack"><input type="checkbox" data-key="pack_21"><span>SIM/eSIM Telkomsel</span></label>
+</div>
+
+<!-- PAROLE -->
+<div class="view" id="v-parole">
+  <div class="view-title serif">Bahasa Indonesia<small>Poche parole che aprono molti sorrisi</small></div>
+  <div class="phr"><div class="phr-id">Terima kasih</div><div class="phr-it">Grazie</div></div><div class="phr"><div class="phr-id">Sama-sama</div><div class="phr-it">Prego / di niente</div></div><div class="phr"><div class="phr-id">Ya / Tidak</div><div class="phr-it">Sì / No</div></div><div class="phr"><div class="phr-id">Selamat pagi</div><div class="phr-it">Buongiorno (mattina)</div></div><div class="phr"><div class="phr-id">Selamat siang / sore</div><div class="phr-it">Buon pomeriggio</div></div><div class="phr"><div class="phr-id">Selamat malam</div><div class="phr-it">Buonasera / notte</div></div><div class="phr"><div class="phr-id">Halo</div><div class="phr-it">Ciao (informale)</div></div><div class="phr"><div class="phr-id">Selamat jalan</div><div class="phr-it">Arrivederci (a chi parte)</div></div><div class="phr"><div class="phr-id">Tolong / Silakan</div><div class="phr-it">Per favore / si accomodi</div></div><div class="phr"><div class="phr-id">Permisi</div><div class="phr-it">Permesso / scusi (passando)</div></div><div class="phr"><div class="phr-id">Maaf</div><div class="phr-it">Scusa (mi dispiace)</div></div><div class="phr"><div class="phr-id">Berapa harganya?</div><div class="phr-it">Quanto costa?</div></div><div class="phr"><div class="phr-id">Terlalu mahal</div><div class="phr-it">Troppo caro</div></div><div class="phr"><div class="phr-id">Murah</div><div class="phr-it">Economico</div></div><div class="phr"><div class="phr-id">Enak</div><div class="phr-it">Buono / delizioso</div></div><div class="phr"><div class="phr-id">Bagus / indah</div><div class="phr-it">Bello / splendido</div></div><div class="phr"><div class="phr-id">Air mineral</div><div class="phr-it">Acqua in bottiglia</div></div><div class="phr"><div class="phr-id">Tidak pedas</div><div class="phr-it">Non piccante</div></div><div class="phr"><div class="phr-id">Di mana toilet?</div><div class="phr-it">Dov'è il bagno?</div></div><div class="phr"><div class="phr-id">Boleh foto?</div><div class="phr-it">Posso fotografare?</div></div><div class="phr"><div class="phr-id">Satu, dua, tiga</div><div class="phr-it">Uno, due, tre</div></div><div class="phr"><div class="phr-id">Teman</div><div class="phr-it">Amico</div></div>
+</div>
+
+<!-- CONSIGLI -->
+<div class="view" id="v-consigli">
+  <div class="view-title serif">Consigli pratici<small>Tocca ogni voce per aprirla</small></div>
+  <details class="acc"><summary>Documenti & visto</summary><div class="acc-b">Per gli italiani: <b>Visa on Arrival</b> o <b>e-VOA</b> per turismo, <b>500.000 IDR</b> (~30&nbsp;€), valido <b>30 giorni</b> prorogabili una volta. Conviene fare l'e-VOA online prima di partire (<i>evisa.imigrasi.go.id</i>) e saltare la coda. Passaporto valido almeno <b>6 mesi</b>.</div></details><details class="acc"><summary>Denaro & valuta</summary><div class="acc-b">Moneta: <b>Rupia indonesiana</b> (1&nbsp;€ ≈ 17-18.000 IDR). Fuori città <b>il contante è re</b>: villaggi, phinisi e mercati quasi solo cash. Bancomat a Makassar, Rantepao, Tambolaka, Waingapu e Labuan Bajo — fate scorta prima delle zone rurali. Carte solo negli hotel medio-grandi.</div></details><details class="acc"><summary>Meteo ad agosto</summary><div class="acc-b">Piena <b>stagione secca</b>, il periodo migliore. <b>Toraja</b> (altopiano): 27-30° di giorno, notti fresche 15-20° (serve una felpa). <b>Sumba</b>: caldo e secco 30-33°, savane dorate. <b>Komodo/Flores</b>: 30-33°, mare calmo e ottima visibilità; attenzione alle correnti.</div></details><details class="acc"><summary>Fuso orario</summary><div class="acc-b">Tutto l'itinerario è in fuso <b>WITA (UTC+8)</b>: <b>+6 ore</b> sull'Italia. Quando in Italia è mezzogiorno, a Toraja e Labuan Bajo sono già le 18:00.</div></details><details class="acc"><summary>Salute</summary><div class="acc-b">Nessuna vaccinazione obbligatoria; consigliate epatite A/B, tifo, tetano. <b>Malaria</b>: rischio nelle aree rurali di Flores e Sumba — valutate la <b>profilassi</b> col medico 4-6 settimane prima. Repellente con <b>DEET</b> (anche dengue), acqua solo in bottiglia. <b>Assicurazione con evacuazione indispensabile.</b></div></details><details class="acc"><summary>Etichetta & cultura</summary><div class="acc-b">I <b>funerali Toraja</b> sono riti sacri, non spettacoli: portate un dono di cortesia (sigarette <i>kretek</i>, caffè, zucchero o una busta), vestitevi sobri e scuri, fotografate solo con permesso. Nei villaggi lasciate una piccola donazione. Usate la <b>mano destra</b> per dare e ricevere; scarpe tolte nelle case; mance apprezzate per guide ed equipaggio.</div></details><details class="acc"><summary>Connettività</summary><div class="acc-b"><b>Telkomsel</b> ha la copertura migliore nelle aree remote (Sumba, Flores, Toraja): SIM in aeroporto col passaporto, oppure <b>eSIM</b> attivata prima di partire. Durante la <b>crociera a Komodo la rete è assente</b>: mettete in conto di restare offline.</div></details><details class="acc"><summary>In barca (mal di mare)</summary><div class="acc-b">Ad agosto qualche onda nei tratti aperti. Prevenite: cerotti alla scopolamina la sera prima, braccialetti anti-nausea, <b>cabina centrale</b>. Guardate l'orizzonte, aria aperta, zenzero; evitate pasti pesanti e alcol.</div></details><details class="acc"><summary>Sicurezza</summary><div class="acc-b">Zona tranquilla e ospitale. I rischi veri sono il <b>traffico</b> sulle strade di montagna e <b>mare e correnti</b>: nuotate solo dove indica la guida. Registratevi su <i>viaggiaresicuri.it</i>.</div></details>
+</div>
+
+<!-- BUDGET -->
+<div class="view" id="v-budget">
+  <div class="view-title serif">Budget &amp; contante<small>Quanto portarne e come gestirlo</small></div>
+  <div class="bnum">
+    <div class="bn"><span>a persona</span><b>350–450&nbsp;€</b></div>
+    <div class="bn"><span>a coppia</span><b>700–900&nbsp;€</b></div>
+    <div class="bn"><span>gruppo di 4</span><b>1.500–1.800&nbsp;€</b></div>
+  </div>
+  <p class="bnote">Il grosso è prepagato: in loco servono soprattutto pasti liberi, bevande, mance, ingressi ai villaggi e souvenir. Verso la fascia alta se contate di comprare <b>ikat</b> o <b>seta</b>.</p>
+  <details class="acc"><summary>Da dove viene la stima (a persona)</summary><div class="acc-b">
+    Pasti e bevande non inclusi (Sulawesi, Giacarta, Labuan Bajo): <b>150–200&nbsp;€</b><br>
+    Mance a guide, autisti ed equipaggio della crociera: <b>50–80&nbsp;€</b><br>
+    Ingressi e donazioni ai villaggi + SIM: <b>20–30&nbsp;€</b><br>
+    Souvenir e artigianato: <b>da 50 a 150&nbsp;€+</b><br>
+    Cuscinetto imprevisti: <b>~50&nbsp;€</b>
+  </div></details>
+  <details class="acc"><summary>Come portarlo &amp; prelevare</summary><div class="acc-b">
+    Non serve tutto in contanti dall'Italia: bancomat a <b>Makassar, Rantepao, Tambolaka, Waingapu e Labuan Bajo</b>. Porta ~200–300&nbsp;€ in <b>euro/dollari puliti</b> da cambiare (le banconote rovinate vengono rifiutate) e integra prelevando. Limite tipico <b>2–2,5&nbsp;mln IDR a prelievo</b>. <b>Preleva prima</b> dell'interno di Sumba e dei <b>tre giorni di crociera</b> (nessun bancomat). Tieni tagli piccoli per mance e donazioni.
+  </div></details>
+  <div class="callout" style="margin-top:9px"><span class="cl-lab">Da verificare</span> Nell'offerta l'<b>ingresso al Parco di Komodo</b> risulta sia tra «Incluso» sia tra «Non incluso»: chiaritelo con l'agenzia. Se non incluso, ~<b>55&nbsp;USD (~50&nbsp;€) a persona</b> (2026).</div>
+  <div class="tracker">
+    <div class="trk-h">Le nostre spese</div>
+    <div class="trk-cur">
+      <button data-cur="€" class="on">€ Euro</button>
+      <button data-cur="IDR">Rp Rupie</button>
+    </div>
+    <div class="trk-total">Totale: <b id="trkTotal">€ 0</b></div>
+    <div class="trk-add">
+      <input id="trkAmt" type="number" inputmode="decimal" placeholder="Importo">
+      <input id="trkNote" type="text" placeholder="Nota (cena, ikat…)">
+      <button id="trkAdd" aria-label="Aggiungi">＋</button>
+    </div>
+    <div id="trkList"></div>
+    <p style="font-size:11px;color:var(--muted);margin:9px 2px 0">Salvate su questo telefono. Il cambio valuta cambia solo l'etichetta, non converte gli importi.</p>
+  </div>
+</div>
+
+<!-- INFO -->
+<div class="view" id="v-info">
+  <div class="view-title serif">Citazioni & note<small>Voci di scrittori e viaggiatori di queste terre</small></div>
+  <div style="display:flex;gap:8px;margin:0 2px 12px">
+    <button class="minibtn" id="exportbtn">⬇ Esporta il mio diario</button>
+  </div>
+  <div class="qcard">«Bhinneka Tunggal Ika — Uniti nella diversità.»<span class="qwho">Motto dell'Indonesia, dal Kakawin Sutasoma (XIV sec.)</span></div><div class="qcard">«Misa' kada dipotuo, pantan kada dipomate — Uniti si vive, divisi si muore.»<span class="qwho">Motto dei Toraja</span></div><div class="qcard">«Nell'aprirne le ali gloriose, il mio cuore prese a battere violentemente… tanta era l'eccitazione.»<span class="qwho">Alfred R. Wallace, «The Malay Archipelago», 1869</span></div><div class="qcard">«Sembra triste che creature così squisite debbano mostrare le loro grazie soltanto in queste regioni selvagge e inospitali.»<span class="qwho">Alfred R. Wallace, 1869</span></div><div class="qcard">«Il primo sospiro dell'Oriente sul mio volto: impalpabile e ammaliante, come la promessa sussurrata di una gioia misteriosa.»<span class="qwho">Joseph Conrad, «Gioventù»</span></div><div class="qcard">«Io sono una bestia selvaggia, scacciata dal suo branco… Voglio vivere ancora mille anni.»<span class="qwho">Chairil Anwar, «Aku», 1943</span></div><div class="qcard">«Vivere una volta soltanto, con pienezza: e poi morire.»<span class="qwho">Chairil Anwar, «Diponegoro», 1943</span></div><div class="qcard">«Voglio amarti con semplicità: con parole che non vengono mai dette dalla legna al fuoco che la fa cenere.»<span class="qwho">Sapardi Djoko Damono, «Aku Ingin»</span></div><div class="qcard">«Una persona istruita deve imparare a essere giusta già a partire dai pensieri.»<span class="qwho">Pramoedya Ananta Toer, «Questo mondo dell'uomo»</span></div><div class="qcard">«Che senso ha l'arte, se resta separata dalla sofferenza che la circonda?»<span class="qwho">W.S. Rendra, «Sajak Sebatang Lisong» (19 agosto 1977)</span></div>
+  <div class="about">
+    <h3>Un viaggio tra quattro amici</h3>
+    <p>Tre isole, tre mondi lontanissimi: l'altopiano dei Toraja dove la morte è una festa, la Sumba dei megaliti e dei cavalli, il mare di Komodo con i suoi draghi. </p>
+    <p class="dates">11 – 27 agosto 2026</p>
+    <p style="font-size:11px;color:#d8c9b0;opacity:.9;margin-top:10px">Le note del diario e le spunte della valigia sono salvate solo su questo telefono. Aggiungi l'app alla schermata Home per usarla come un'app, anche offline.</p>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <button data-view="giorni" class="active"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2.5" x2="8" y2="6"/><line x1="16" y1="2.5" x2="16" y2="6"/></svg><span>Giorni</span></button>
+  <button data-view="valigia"><svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V8"/><line x1="12" y1="11" x2="12" y2="17"/></svg><span>Valigia</span></button>
+  <button data-view="parole"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg><span>Parole</span></button>
+  <button data-view="consigli"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="11" x2="12" y2="16.5"/><circle cx="12" cy="7.8" r="0.6" fill="currentColor" stroke="none"/></svg><span>Consigli</span></button>
+  <button data-view="budget"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h11v3"/><rect x="3" y="8" width="18" height="12" rx="2"/><circle cx="17" cy="14" r="1.3" fill="currentColor" stroke="none"/></svg><span>Budget</span></button>
+  <button data-view="info"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="9" y1="11.5" x2="15" y2="11.5"/></svg><span>Info</span></button>
+</nav>
+
+<script>
+const views=document.querySelectorAll('.view');
+const navbtns=document.querySelectorAll('.nav button');
+function showView(name){
+  views.forEach(v=>v.classList.toggle('active',v.id==='v-'+name));
+  navbtns.forEach(b=>b.classList.toggle('active',b.dataset.view===name));
+  document.querySelectorAll('.detail').forEach(d=>d.classList.remove('active'));
+  document.getElementById('daylist').style.display='block';
+  document.getElementById('v-giorni').style.display = (name==='giorni')?'block':'none';
+  window.scrollTo(0,0);
+  document.getElementById('backwrap').style.display='none';
+}
+navbtns.forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
+
+// day detail open/close
+const listView=document.getElementById('v-giorni');
+document.querySelectorAll('.daycard').forEach(c=>{
+  c.addEventListener('click',()=>{
+    const i=c.dataset.day;
+    document.getElementById('daylist').style.display='none';
+    document.querySelectorAll('.detail').forEach(d=>d.classList.remove('active'));
+    const det=document.querySelector('.detail[data-detail="'+i+'"]');
+    det.classList.add('active');
+    document.getElementById('backwrap').style.display='flex';
+    window.scrollTo(0,0);
+  });
+});
+document.getElementById('backbtn').addEventListener('click',()=>{
+  document.querySelectorAll('.detail').forEach(d=>d.classList.remove('active'));
+  document.getElementById('daylist').style.display='block';
+  document.getElementById('backwrap').style.display='none';
+  window.scrollTo(0,0);
+});
+
+// persistence: diary + packing
+function load(){
+  document.querySelectorAll('[data-key]').forEach(el=>{
+    const v=localStorage.getItem(el.dataset.key);
+    if(v===null) return;
+    if(el.type==='checkbox') el.checked=(v==='1');
+    else el.value=v;
+  });
+  updateCount();
+}
+document.querySelectorAll('textarea[data-key]').forEach(t=>{
+  let tmr;
+  t.addEventListener('input',()=>{
+    localStorage.setItem(t.dataset.key,t.value);
+    const s=t.parentElement.querySelector('.saved');
+    if(s){s.textContent='✓ salvato';s.style.opacity=1;clearTimeout(tmr);tmr=setTimeout(()=>s.style.opacity=0,1200);}
+  });
+});
+document.querySelectorAll('input[type=checkbox][data-key]').forEach(c=>{
+  c.addEventListener('change',()=>{localStorage.setItem(c.dataset.key,c.checked?'1':'0');updateCount();});
+});
+function updateCount(){
+  const all=document.querySelectorAll('.pack input');
+  const done=[...all].filter(c=>c.checked).length;
+  const el=document.getElementById('pkcount');
+  if(el) el.textContent=done+' / '+all.length;
+}
+// export diary
+document.getElementById('exportbtn')?.addEventListener('click',()=>{
+  let out='DIARIO DI VIAGGIO — INDONESIA 2026\n\n';
+  document.querySelectorAll('.detail').forEach(d=>{
+    const ta=d.querySelector('textarea'); const t=d.querySelector('h2').textContent;
+    const dt=d.querySelector('.det-eyebrow').textContent;
+    if(ta && ta.value.trim()){out+='■ '+dt+' — '+t+'\n'+ta.value.trim()+'\n\n';}
+  });
+  if(out.length<45) out+='(nessuna nota ancora)\n';
+  const blob=new Blob([out],{type:'text/plain'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='diario-indonesia.txt';a.click();
+});
+document.getElementById('resetpack')?.addEventListener('click',()=>{
+  if(confirm('Azzerare tutte le spunte della valigia?')){
+    document.querySelectorAll('.pack input').forEach(c=>{c.checked=false;localStorage.setItem(c.dataset.key,'0');});
+    updateCount();
+  }
+});
+
+// expense tracker
+const CUR={sym: localStorage.getItem('cur')||'€'};
+let expenses=[];
+try{ expenses=JSON.parse(localStorage.getItem('expenses')||'[]'); }catch(e){ expenses=[]; }
+function fmt(n){ return CUR.sym+' '+(Math.round(n*100)/100).toLocaleString('it-IT'); }
+function renderTrk(){
+  const list=document.getElementById('trkList'); if(!list) return;
+  list.innerHTML=''; let tot=0;
+  if(!expenses.length){ list.innerHTML='<div class="trk-empty">Nessuna spesa annotata.</div>'; }
+  expenses.forEach((e,idx)=>{
+    tot+=Number(e.a)||0;
+    const row=document.createElement('div'); row.className='trk-row';
+    row.innerHTML='<span class="tn">'+(e.n?e.n:'Spesa')+'</span>'+
+      '<span><span class="ta">'+fmt(Number(e.a))+'</span>'+
+      '<button data-i="'+idx+'" aria-label="Elimina">✕</button></span>';
+    list.appendChild(row);
+  });
+  const t=document.getElementById('trkTotal'); if(t) t.textContent=fmt(tot);
+}
+function saveTrk(){ localStorage.setItem('expenses',JSON.stringify(expenses)); renderTrk(); }
+document.getElementById('trkAdd')?.addEventListener('click',()=>{
+  const ai=document.getElementById('trkAmt'); const amt=parseFloat(ai.value);
+  if(isNaN(amt)){ ai.focus(); return; }
+  const note=document.getElementById('trkNote').value.trim();
+  expenses.push({a:amt,n:note});
+  ai.value=''; document.getElementById('trkNote').value=''; ai.focus();
+  saveTrk();
+});
+document.getElementById('trkList')?.addEventListener('click',(e)=>{
+  const b=e.target.closest('button[data-i]'); if(!b) return;
+  expenses.splice(Number(b.dataset.i),1); saveTrk();
+});
+document.querySelectorAll('.trk-cur button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    CUR.sym=btn.dataset.cur; localStorage.setItem('cur',CUR.sym);
+    document.querySelectorAll('.trk-cur button').forEach(x=>x.classList.toggle('on',x.dataset.cur===CUR.sym));
+    renderTrk();
+  });
+});
+document.querySelectorAll('.trk-cur button').forEach(x=>x.classList.toggle('on',x.dataset.cur===CUR.sym));
+renderTrk();
+
+load();
+</script>
+</body>
+</html>
